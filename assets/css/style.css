@@ -1,0 +1,104 @@
+/* assets/css/style.css */
+
+/* basic reset */
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial; margin:0; background:#ffffff url('/img/pngtree-race-with-horses-racing-across-the-dirt-surface-image_2554301.jpg') center/cover no-repeat fixed; color:#000000;}
+a{color:#000000}
+a:visited{color:#000000}
+a:hover{color:#000000}
+
+/* header */
+.site-header{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:18px 28px;
+  background:linear-gradient(90deg,#081124,#0a243a);
+  border-bottom:1px solid rgba(255,255,255,0.02);
+}
+.site-header .logo a{color:#ffffff; text-decoration:none; font-weight:700; font-size:1.2rem;}
+.header-actions{display:block}
+.site-header .search{display:flex; gap:6px;}
+.site-header input{padding:8px 10px; border-radius:6px; border:1px solid #93c5fd; background:#ffffff; color:#000000}
+
+/* layout */
+.layout{
+  display:grid;
+  grid-template-columns: 220px 1fr 300px;
+  gap:20px;
+  padding:28px;
+  align-items:start;
+}
+.auth-wrap{padding:28px; background:rgba(191,219,254,.4)}
+
+/* sidebar */
+.sidebar{
+  background:transparent;
+  padding:16px;
+  border-radius:10px;
+  min-height:400px;
+  box-shadow:none;
+}
+.sidebar nav ul{list-style:none; padding:0; margin:0;}
+.sidebar nav li{margin-bottom:8px;}
+.sidebar nav a{display:block; color:#000000; text-decoration:none; padding:10px; border-radius:10px; font-weight:700; background:rgba(191,219,254,.6);}
+.sidebar nav a.active{background:rgba(191,219,254,.9);}
+.sidebar nav a:hover{background:rgba(191,219,254,.8); color:#000000}
+.sidebar nav a:visited{color:#000000}
+
+/* main content */
+.main-content{background:transparent;}
+.hero{margin-bottom:18px}
+.hero h1{margin:0 0 6px 0; font-size:1.6rem}
+.cards-grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(160px,1fr));
+  gap:18px;
+}
+@media (max-width: 1200px){
+  .cards-grid{grid-template-columns:repeat(3,minmax(160px,1fr));}
+}
+@media (max-width: 800px){
+  .cards-grid{grid-template-columns:repeat(2,minmax(160px,1fr));}
+}
+.card{
+  background:rgba(191,219,254,.6);
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-4px) scale(1.01); box-shadow:0 8px 20px rgba(0,0,0,0.25);} 
+.card .thumb img{width:100%; height:160px; object-fit:cover; display:block;}
+.card-body{padding:12px}
+.card-body h3{margin:0 0 6px 0; font-size:1rem}
+.muted{color:#000000; font-size:0.9rem}
+
+/* right column */
+.right-col .box{
+  background:transparent; padding:14px; border-radius:10px; margin-bottom:12px;
+}
+.right-col .box li{font-weight:700; color:#111827; background:rgba(191,219,254,.6); padding:8px; border-radius:8px; margin-bottom:8px}
+.right-col .box a{color:#000000; text-decoration:none}
+.right-col .box a:visited{color:#000000}
+.right-col .box a:hover{color:#000000}
+
+/* list page */
+.list .list-item{display:flex; gap:12px; padding:12px; background:rgba(191,219,254,.6); border-radius:8px; margin-bottom:10px; align-items:center}
+.list .list-item img{width:80px; height:60px; object-fit:cover; border-radius:6px}
+
+/* profile */
+.profile-card{display:flex; gap:18px; background:rgba(191,219,254,.6); padding:18px; border-radius:10px}
+.profile-card .left img{width:320px; max-width:100%; border-radius:8px}
+
+/* footer */
+.site-footer{padding:6px 12px; color:#000000; font-size:0.75rem; text-align:center; position:fixed; left:0; bottom:0; width:100%; background:rgba(191,219,254,.4)}
+.logout-fab{position:fixed; right:8px; bottom:30px; background:rgba(191,219,254,.6); color:#000; padding:10px 12px; border-radius:999px; text-decoration:none; font-weight:700; box-shadow:0 4px 12px rgba(0,0,0,0.15); z-index:1000}
+.profile-fab{position:fixed; right:8px; bottom:80px; background:rgba(191,219,254,.6); color:#000; padding:10px 12px; border-radius:999px; text-decoration:none; font-weight:700; box-shadow:0 4px 12px rgba(0,0,0,0.15); z-index:1000}
+
+/* responsive */
+@media (max-width: 980px){
+  .layout{grid-template-columns: 1fr; padding:18px}
+  .sidebar{order:2}
+  .right-col{order:3}
+}

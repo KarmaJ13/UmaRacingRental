@@ -1,0 +1,149 @@
+[
+    {
+        "id": 1,
+        "name": "Daniel",
+        "email": "daniel@gmail.com",
+        "password_hash": "$2y$10$gUPYgQHirgXvOirHFZPo4OS7d7BXRjRC1ix7.NVRnSMgq.rAZa9We",
+        "created_at": "2025-11-23T23:04:11+01:00",
+        "balance": 226,
+        "transactions": [
+            {
+                "id": "692443959bdde9.24740138",
+                "type": "credit",
+                "amount": 1,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T12:37:57+01:00"
+            },
+            {
+                "id": "69244399205f50.24404062",
+                "type": "credit",
+                "amount": 100,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T12:38:01+01:00"
+            },
+            {
+                "id": "692443b2f40e10.27741038",
+                "type": "credit",
+                "amount": 200,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T12:38:26+01:00"
+            },
+            {
+                "id": "692443b6920961.59352389",
+                "type": "debit",
+                "amount": -100,
+                "description": "Aluguel de Deep Impact (1 dia(s))",
+                "meta": {
+                    "horse": "Deep Impact",
+                    "days": 1
+                },
+                "date": "2025-11-24T12:38:30+01:00"
+            },
+            {
+                "id": "6924449c4e4739.51789587",
+                "type": "credit",
+                "amount": 325,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T12:42:20+01:00"
+            },
+            {
+                "id": "692446eacbf528.40696139",
+                "type": "credit",
+                "amount": 100,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T12:52:10+01:00"
+            },
+            {
+                "id": "692446fb288e82.46246341",
+                "type": "debit",
+                "amount": -400,
+                "description": "Aluguel de Gentildonna (4 dia(s))",
+                "meta": {
+                    "horse": "Gentildonna",
+                    "days": 4
+                },
+                "date": "2025-11-24T12:52:27+01:00"
+            }
+        ],
+        "contract_accepted": true
+    },
+    {
+        "id": 2,
+        "name": "Daniel2",
+        "email": "daniel2@gmail.com",
+        "password_hash": "$2y$10$WJNckSwuo\/1QFJSgtUTNheXdQVWdotc1dtVbqrOMZa5rjMCgyTtA6",
+        "created_at": "2025-11-23T23:46:34+01:00"
+    },
+    {
+        "id": 3,
+        "name": "RaiburaUnk",
+        "email": "raiburapayunk@gmail.com",
+        "password_hash": "$2y$10$WJNckSwuo\/1QFJSgtUTNheXdQVWdotc1dtVbqrOMZa5rjMCgyTtA6",
+        "created_at": "2025-11-24T01:33:42+01:00",
+        "balance": 0,
+        "transactions": [
+            {
+                "id": "692450d47ca722.11263880",
+                "type": "credit",
+                "amount": 300,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T13:34:28+01:00"
+            },
+            {
+                "id": "692451026763c7.69023984",
+                "type": "debit",
+                "amount": -300,
+                "description": "Aluguel de Deep Impact (3 dia(s))",
+                "meta": {
+                    "horse": "Deep Impact",
+                    "days": 3
+                },
+                "date": "2025-11-24T13:35:14+01:00"
+            }
+        ],
+        "contract_accepted": true
+    },
+    {
+        "id": 4,
+        "name": "Daniel3",
+        "email": "daniel9@gmail.com",
+        "password_hash": "$2y$10$bTu.SolGHnZIC1aaE5skpOrhmfGZqbPwE2puBp4cRN5QE0pWN2ly.",
+        "created_at": "2025-11-24T10:21:44+01:00"
+    },
+    {
+        "id": 5,
+        "name": "estacio",
+        "email": "estacio123@gmail",
+        "password_hash": "$2y$10$0vX1wJScFbQP\/NZnFo.EhO\/oISEYuhV3XNf21QcZUzkHqX01WRIwa",
+        "created_at": "2025-11-24T12:53:16+01:00",
+        "balance": 0,
+        "transactions": [
+            {
+                "id": "69244739938290.88613072",
+                "type": "credit",
+                "amount": 100,
+                "description": "Depósito",
+                "meta": [],
+                "date": "2025-11-24T12:53:29+01:00"
+            },
+            {
+                "id": "692447417f5fa2.51470007",
+                "type": "debit",
+                "amount": -100,
+                "description": "Aluguel de Deep Impact (1 dia(s))",
+                "meta": {
+                    "horse": "Deep Impact",
+                    "days": 1
+                },
+                "date": "2025-11-24T12:53:37+01:00"
+            }
+        ],
+        "contract_accepted": true
+    }
+]
